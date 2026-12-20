@@ -1,0 +1,27 @@
+/******** navbar ********/
+@media  (min-width:600px){
+    
+    .image {
+        width: 33%;
+    }
+  
+
+}
+
+@media  (min-width:800px){
+    
+    .image {
+        width: 25%;
+    }
+}
+
+@media  (max-width:600px){
+    
+    /* .prup .prupImage {
+        width: 80%;
+        height: 50%;
+        align-items: center;
+    }
+   */
+
+}
